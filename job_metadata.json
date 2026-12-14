@@ -741,6 +741,13 @@
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
+  "https://apply.careers.microsoft.com/careers/job/1970393557098591": {
+    "added_at": "2026-12-14T04:09:32.170427+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "applyguy",
+    "source_page": "https://github.com/ApplyGuy/2027-New-Grad-Jobs"
+  },
   "https://apply.careers.microsoft.com/careers/job/1970393557109140": {
     "added_at": "2026-12-08T23:56:23.220806+00:00",
     "category": "AI/ML",
@@ -18586,6 +18593,13 @@
   },
   "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045": {
     "added_at": "2026-12-13T05:05:19.204956+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046": {
+    "added_at": "2026-12-14T04:09:32.170427+00:00",
     "category": "SWE",
     "eligibility": "curated-new-grad",
     "source_id": "speedy-swe",
