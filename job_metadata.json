@@ -573,12 +573,26 @@
     "source_id": "speedy-aiml",
     "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
   },
+  "https://app.dover.io/apply/job/73903e9a-8eb3-4215-98b0-4a27c92f192c/": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
   "https://app.dover.io/apply/job/afe91f3c-aa4f-42e2-b475-6e10dd65ac40/": {
     "added_at": "2026-11-18T21:08:03.374748+00:00",
     "category": "AI/ML",
     "eligibility": "curated-new-grad",
     "source_id": "speedy-aiml",
     "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
+  "https://app.dover.io/apply/job/c4e44d44-219f-47c1-9eb5-71baca6523dd/": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
   "https://app.dover.io/apply/job/e665c74e-d18d-4f3d-b568-ea134804953a/": {
     "added_at": "2026-11-18T21:08:03.374748+00:00",
@@ -1930,6 +1944,13 @@
     "eligibility": "curated-new-grad",
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://blackstone.wd1.myworkdayjobs.com/en-US/blackstone_campus_careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
   },
   "https://bln24.applytojob.com/apply/V6vmomRT9r/Junior-Software-Developer": {
     "added_at": "2026-10-23T17:45:06.469328+00:00",
@@ -3375,6 +3396,13 @@
   },
   "https://careers.jhuapl.edu/jobs/61484?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify": {
     "added_at": "2026-12-15T10:36:03.216332+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "simplify",
+    "source_page": "https://github.com/SimplifyJobs/New-Grad-Positions"
+  },
+  "https://careers.leonardodrs.com/job/Germantown-Software-Engineer-III-Radar-Software-MD-20876/1439248800/?ats=successfactors&utm_source=Simplify&ref=Simplify": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
     "category": "SWE",
     "eligibility": "curated-new-grad",
     "source_id": "simplify",
@@ -8861,8 +8889,36 @@
     "source_id": "vansh",
     "source_page": "https://github.com/vanshb03/New-Grad-2027"
   },
+  "https://go.vansh.nyc/2bX?s=A": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "vansh",
+    "source_page": "https://github.com/vanshb03/New-Grad-2027"
+  },
+  "https://go.vansh.nyc/2bY?s=A": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "vansh",
+    "source_page": "https://github.com/vanshb03/New-Grad-2027"
+  },
   "https://go.vansh.nyc/2bf?s=A": {
     "added_at": "2026-12-27T18:22:16.492962+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "vansh",
+    "source_page": "https://github.com/vanshb03/New-Grad-2027"
+  },
+  "https://go.vansh.nyc/2bl?s=A": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "vansh",
+    "source_page": "https://github.com/vanshb03/New-Grad-2027"
+  },
+  "https://go.vansh.nyc/2c1?s=A": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
     "category": "SWE",
     "eligibility": "curated-new-grad",
     "source_id": "vansh",
@@ -12872,6 +12928,13 @@
     "source_id": "speedy-aiml",
     "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
   },
+  "https://jobs.ashbyhq.com/newtson/831eded6-d4f6-4e18-ae3c-d98cc0ca28d6/application?embed=true&utm_source=Simplify&ref=Simplify": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "simplify",
+    "source_page": "https://github.com/SimplifyJobs/New-Grad-Positions"
+  },
   "https://jobs.ashbyhq.com/northwoodspace/f7b9e8d5-7368-4a54-b445-ff647f12b1b6": {
     "added_at": "2026-10-30T18:27:30.498660+00:00",
     "category": "SWE",
@@ -13347,6 +13410,13 @@
     "eligibility": "curated-new-grad",
     "source_id": "simplify",
     "source_page": "https://github.com/SimplifyJobs/New-Grad-Positions"
+  },
+  "https://jobs.jobvite.com/tylertech/job/owuizfwB": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
   "https://jobs.l3harris.com/job/Colorado-Springs-Associate,-Software-Engineer-CO-80916/1441835200/?ats=successfactors&utm_source=vansh&ref=vansh": {
     "added_at": "2026-10-23T17:45:06.469328+00:00",
@@ -17800,6 +17870,13 @@
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
+  "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
   "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/Illinois---Chicago/AI-Product-Associate-Analyst--Early-Talent_JR367622-2": {
     "added_at": "2026-11-08T18:14:26.468929+00:00",
     "category": "AI/ML",
@@ -18208,6 +18285,13 @@
   },
   "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/New-Grad--Robotics-Software-Engineer_R8496": {
     "added_at": "2026-11-12T20:40:43.295295+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "applyguy",
+    "source_page": "https://github.com/ApplyGuy/2027-New-Grad-Jobs"
+  },
+  "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
     "category": "SWE",
     "eligibility": "curated-new-grad",
     "source_id": "applyguy",
@@ -19115,6 +19199,13 @@
     "eligibility": "curated-new-grad",
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9206126317777_1&requisitionId=9206126317777_1&utm_source=Simplify&ref=Simplify": {
+    "added_at": "2026-12-28T23:13:06.266671+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "simplify",
+    "source_page": "https://github.com/SimplifyJobs/New-Grad-Positions"
   },
   "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a670083c-06c1-4384-81c6-516aa161864a&jobId=600667": {
     "added_at": "2026-12-05T21:09:59.011351+00:00",
