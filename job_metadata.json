@@ -83,6 +83,13 @@
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
+  "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/VA---Reston/Java-Backend-Developer-6686013_15071838": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
   "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Walnut-Creek-1255-Treat-Blvd-Corp/Data-Engineer-Databricks-Junior-6685235_15069941": {
     "added_at": "2026-12-31T20:25:49.903444+00:00",
     "category": "DE",
@@ -166,6 +173,13 @@
     "eligibility": "curated-new-grad",
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
   },
   "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Engineer_R173455": {
     "added_at": "2026-11-09T22:53:59.235627+00:00",
@@ -4600,6 +4614,34 @@
   },
   "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808154": {
     "added_at": "2026-12-31T20:25:49.903444+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808206": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808240": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808245": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808419": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
     "category": "SWE",
     "eligibility": "curated-new-grad",
     "source_id": "speedy-swe",
@@ -9134,6 +9176,20 @@
     "source_id": "vansh",
     "source_page": "https://github.com/vanshb03/New-Grad-2027"
   },
+  "https://go.vansh.nyc/2dX?s=A": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "vansh",
+    "source_page": "https://github.com/vanshb03/New-Grad-2027"
+  },
+  "https://go.vansh.nyc/2e7?s=A": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "vansh",
+    "source_page": "https://github.com/vanshb03/New-Grad-2027"
+  },
   "https://go.vansh.nyc/AC?s=A": {
     "added_at": "2026-10-25T17:05:27.146648+00:00",
     "category": "SWE",
@@ -10534,6 +10590,13 @@
     "source_id": "speedy-aiml",
     "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
   },
+  "https://gsknch.wd3.myworkdayjobs.com/en-US/gskcareers/job/Richmond-Sherwood/Stability-Data-Scientist_550114": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
   "https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---DC-Washington/Junior-Data-Scientist_45736": {
     "added_at": "2026-10-29T18:49:54.001478+00:00",
     "category": "AI/ML",
@@ -10613,6 +10676,20 @@
   },
   "https://harbourvest.wd5.myworkdayjobs.com/en-US/hvp/job/Boston/Junior-Quantitative-Investment-Engineer_R2609": {
     "added_at": "2026-11-05T20:29:53.330203+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
+  "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22931": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
+  "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/189893": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
     "category": "AI/ML",
     "eligibility": "curated-new-grad",
     "source_id": "speedy-aiml",
@@ -14132,6 +14209,13 @@
     "source_id": "simplify",
     "source_page": "https://github.com/SimplifyJobs/New-Grad-Positions"
   },
+  "https://jobs.redhawk-tech.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
   "https://jobs.smartrecruiters.com/AbbVie/3743990016715126?utm_source=Simplify&ref=Simplify": {
     "added_at": "2026-11-07T17:57:33.964080+00:00",
     "category": "SWE",
@@ -14204,6 +14288,13 @@
   },
   "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017623916-data-scientist?oga=true": {
     "added_at": "2026-12-31T20:25:49.903444+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
+  "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682976-exemptions-data-analyst?oga=true": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
     "category": "AI/ML",
     "eligibility": "curated-new-grad",
     "source_id": "speedy-aiml",
@@ -16302,6 +16393,13 @@
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
+  "https://medicuseconomics.bamboohr.com/careers/66": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
   "https://medtronic.wd1.myworkdayjobs.com/en-US/medtroniccareers/job/Mounds-View-Minnesota-United-States-of-America/Software-Quality-Engineer-I_R72406-1": {
     "added_at": "2026-11-06T19:52:31.401214+00:00",
     "category": "SWE",
@@ -16589,6 +16687,13 @@
     "source_id": "speedy-aiml",
     "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
   },
+  "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors&utm_source=Simplify&ref=Simplify": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "simplify",
+    "source_page": "https://github.com/SimplifyJobs/New-Grad-Positions"
+  },
   "https://nexthopai.bamboohr.com/careers/62/?utm_source=Simplify&ref=Simplify": {
     "added_at": "2026-10-23T17:45:06.469328+00:00",
     "category": "SWE",
@@ -16868,6 +16973,20 @@
     "eligibility": "curated-new-grad",
     "source_id": "applyguy",
     "source_page": "https://github.com/ApplyGuy/2027-New-Grad-Jobs"
+  },
+  "https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-II_JR-46562-1": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "DE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
+  "https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "DE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
   },
   "https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer_JR-46575-1": {
     "added_at": "2026-12-17T18:14:20.521176+00:00",
@@ -17254,6 +17373,13 @@
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
+  "https://omegahires.applytojob.com/apply/4sJwaiRRbr/Java-Backend-Services-Engineer": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
   "https://omegahires.applytojob.com/apply/5UEJBckOFZ/Oracle-Cloud-Financials-ERP-Consultant-Remote-USA": {
     "added_at": "2026-10-27T18:34:50.362998+00:00",
     "category": "SWE",
@@ -17282,6 +17408,13 @@
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
+  "https://omegahires.applytojob.com/apply/aPY5r8bnxQ/Java-And-Angular-Full-Stack-Engineer": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
   "https://omegahires.applytojob.com/apply/hTaXTmzU26/Azure-Cloud-Security-Engineer": {
     "added_at": "2026-12-15T10:36:03.216332+00:00",
     "category": "SWE",
@@ -17289,8 +17422,22 @@
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
+  "https://omegahires.applytojob.com/apply/shsNUf0HfG/Java-And-React-Full-Stack-Developer": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
   "https://omegahires.applytojob.com/apply/wAnhTvCb3o/Cloud-IAM-Security-Engineer": {
     "added_at": "2026-11-10T20:17:40.517513+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://omegahires.applytojob.com/apply/zAHabdAKYI/Junior-Java-Developer": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
     "category": "SWE",
     "eligibility": "curated-new-grad",
     "source_id": "speedy-swe",
@@ -17316,6 +17463,13 @@
     "eligibility": "curated-new-grad",
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://onetp.wd1.myworkdayjobs.com/en-US/teleperformance/job/TPUS-El-Paso-TX/Enterprise-AI-Support-Member_REQ-2026-70926": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
   },
   "https://optioncare.wd1.myworkdayjobs.com/en-US/optioncare/job/Baltimore-MD/Infusion-Nurse-II---AIC_R37758": {
     "added_at": "2026-11-05T20:29:53.330203+00:00",
@@ -17996,6 +18150,13 @@
     "source_id": "speedy-aiml",
     "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
   },
+  "https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "AI/ML",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
   "https://recruiting.ultipro.com/ida1000/JobBoard/26bbbd4e-7790-a471-7482-a40a1f3f8f25/OpportunityDetail?opportunityId=389d151c-9399-41ab-ab00-1615b71c6b9c": {
     "added_at": "2026-12-31T20:25:49.903444+00:00",
     "category": "SWE",
@@ -18013,6 +18174,13 @@
   "https://recruiting.ultipro.com/pek1000pekin/JobBoard/f50c3047-3e5f-4b04-8da7-b988adac0b54/OpportunityDetail?opportunityId=4261ebac-0628-477a-ae44-c75b12c3837a": {
     "added_at": "2026-12-29T20:39:02.674194+00:00",
     "category": "DE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-aiml",
+    "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
+  "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=e8bbca61-16ac-44fd-80cf-c8b39c72efcf": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "AI/ML",
     "eligibility": "curated-new-grad",
     "source_id": "speedy-aiml",
     "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
@@ -21160,6 +21328,13 @@
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
+  "https://www.amazon.jobs/jobs/10627335/apply": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
   "https://www.amazon.jobs/jobs/10628275/apply": {
     "added_at": "2026-12-24T19:25:46.597979+00:00",
     "category": "SWE",
@@ -21454,12 +21629,33 @@
     "source_id": "speedy-swe",
     "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
+  "https://www.amazon.jobs/jobs/10639357/apply": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
+  "https://www.amazon.jobs/jobs/10639359/apply": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
+  },
   "https://www.amazon.jobs/jobs/10639720/apply": {
     "added_at": "2026-12-31T20:25:49.903444+00:00",
     "category": "AI/ML",
     "eligibility": "curated-new-grad",
     "source_id": "speedy-aiml",
     "source_page": "https://github.com/speedyapply/2027-AI-College-Jobs"
+  },
+  "https://www.amazon.jobs/jobs/10640257/apply": {
+    "added_at": "2027-01-01T20:41:22.598706+00:00",
+    "category": "SWE",
+    "eligibility": "curated-new-grad",
+    "source_id": "speedy-swe",
+    "source_page": "https://github.com/speedyapply/2027-SWE-College-Jobs"
   },
   "https://www.asm.com/open-vacancies/?gh_jid=5019821101": {
     "added_at": "2026-11-06T19:52:31.401214+00:00",
